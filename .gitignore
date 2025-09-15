@@ -4,6 +4,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 package-lock.json
+lerna-debug.log*
 
 # Hardhat artifacts and cache
 artifacts/
@@ -35,8 +36,11 @@ logs
 *.log
 *.csv
 
-# Optional: Hardhat Ignition (if you want to ignore its deployments)
+# Optional: Hardhat Ignition
 ignition/deployments/
 
-# Optional: Truffle / Ganache leftovers (if ever used)
+# Optional: Truffle / Ganache leftovers
 build/
+
+# Node.js diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
