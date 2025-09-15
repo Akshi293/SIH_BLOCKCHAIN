@@ -1,0 +1,42 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Hardhat artifacts and cache
+artifacts/
+cache/
+coverage/
+coverage.json
+
+# Typechain / TypeScript generated files
+types/
+dist/
+ts-node-dev*
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE / OS specific files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs
+*.log
+*.csv
+
+# Optional: Hardhat Ignition (if you want to ignore its deployments)
+ignition/deployments/
+
+# Optional: Truffle / Ganache leftovers (if ever used)
+build/
